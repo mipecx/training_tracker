@@ -10,10 +10,9 @@
       "reps_target": "6–10",
       "rest_sec": 240,
       "notes": "Grip slightly wider than shoulder-width. Full range — up to the chin, down to straight arms.",
-      "technique": {
-        "text": "Grip slightly wider than shoulder-width, shoulders down and back. Drive your elbows toward your hips. Full range of motion is a must.",
-        "image": ""
-      },
+      "difficulty_level": 2,
+      "difficulty_max": 5,
+      "difficulty_threshold": 10,
       "progression": [
         {
           "level": 1,
@@ -41,9 +40,10 @@
           "description": "Negatives with one arm"
         }
       ],
-      "difficulty_level": 1,
-      "difficulty_max": 5,
-      "difficulty_threshold": 10
+      "technique": {
+        "text": "Grip slightly wider than shoulder-width, shoulders down and back. Drive your elbows toward your hips. Full range of motion is a must.",
+        "image": ""
+      }
     },
     {
       "id": "chinups",
@@ -52,10 +52,9 @@
       "reps_target": "8–10",
       "rest_sec": 120,
       "notes": "Underhand grip — more biceps.",
-      "technique": {
-        "text": "Underhand grip at shoulder-width. Drive elbows down, chest to the bar. Pause at the top.",
-        "image": ""
-      },
+      "difficulty_level": 2,
+      "difficulty_max": 4,
+      "difficulty_threshold": 10,
       "progression": [
         {
           "level": 1,
@@ -78,9 +77,10 @@
           "description": "Progression to one-arm chin-ups"
         }
       ],
-      "difficulty_level": 1,
-      "difficulty_max": 4,
-      "difficulty_threshold": 10
+      "technique": {
+        "text": "Underhand grip at shoulder-width. Drive elbows down, chest to the bar. Pause at the top.",
+        "image": ""
+      }
     },
     {
       "id": "australian_rows",
@@ -89,10 +89,9 @@
       "reps_target": "8–12",
       "rest_sec": 150,
       "notes": "Body straight like a plank. The more horizontal, the harder.",
-      "technique": {
-        "text": "Body straight like a plank from heels to head. Pull your chest to the grip point. Squeeze your shoulder blades at the end.",
-        "image": ""
-      },
+      "difficulty_level": 2,
+      "difficulty_max": 4,
+      "difficulty_threshold": 12,
       "progression": [
         {
           "level": 1,
@@ -115,21 +114,21 @@
           "description": "One arm"
         }
       ],
-      "difficulty_level": 1,
-      "difficulty_max": 4,
-      "difficulty_threshold": 12
+      "technique": {
+        "text": "Body straight like a plank from heels to head. Pull your chest to the grip point. Squeeze your shoulder blades at the end.",
+        "image": ""
+      }
     },
     {
       "id": "band_pulls",
-      "name": "Band Pulls",
+      "name": "Band Pull-aparts",
       "sets": 3,
       "reps_target": "12–15",
       "rest_sec": 90,
       "notes": "Band pull-aparts. Rear delt health.",
-      "technique": {
-        "text": "Arms straight, pull the band toward your chest while spreading your arms out. Squeeze your shoulder blades.",
-        "image": ""
-      },
+      "difficulty_level": 1,
+      "difficulty_max": 2,
+      "difficulty_threshold": 15,
       "progression": [
         {
           "level": 1,
@@ -142,21 +141,21 @@
           "description": "Stiff band"
         }
       ],
-      "difficulty_level": 1,
-      "difficulty_max": 2,
-      "difficulty_threshold": 15
+      "technique": {
+        "text": "Arms straight, pull the band toward your chest while spreading your arms out. Squeeze your shoulder blades.",
+        "image": ""
+      }
     },
     {
       "id": "face_pulls",
-      "name": "Face Pulls",
+      "name": "Face Pulls (band)",
       "sets": 3,
       "reps_target": "12–15",
       "rest_sec": 90,
       "notes": "Shoulder health. Pull toward your face, elbows above shoulder line.",
-      "technique": {
-        "text": "Pull toward the bridge of your nose, elbows above your shoulder line. At the end point, externally rotate the shoulder.",
-        "image": ""
-      },
+      "difficulty_level": 1,
+      "difficulty_max": 2,
+      "difficulty_threshold": 15,
       "progression": [
         {
           "level": 1,
@@ -169,9 +168,10 @@
           "description": "Stiffer band"
         }
       ],
-      "difficulty_level": 1,
-      "difficulty_max": 2,
-      "difficulty_threshold": 15
+      "technique": {
+        "text": "Pull toward the bridge of your nose, elbows above your shoulder line. At the end point, externally rotate the shoulder.",
+        "image": ""
+      }
     },
     {
       "id": "dead_hang",
@@ -180,10 +180,10 @@
       "reps_target": "max",
       "rest_sec": 60,
       "notes": "Hanging from the bar for shoulder and grip health.",
-      "technique": {
-        "text": "Relax your shoulders, then activate your shoulder blades down and back. Breathe calmly.",
-        "image": ""
-      },
+      "is_timed": true,
+      "difficulty_level": 1,
+      "difficulty_max": 3,
+      "difficulty_threshold": 60,
       "progression": [
         {
           "level": 1,
@@ -201,10 +201,10 @@
           "description": "Alternating one arm"
         }
       ],
-      "is_timed": true,
-      "difficulty_level": 1,
-      "difficulty_max": 3,
-      "difficulty_threshold": 60
+      "technique": {
+        "text": "Relax your shoulders, then activate your shoulder blades down and back. Breathe calmly.",
+        "image": ""
+      }
     }
   ]
 }
